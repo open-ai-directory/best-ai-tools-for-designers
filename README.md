@@ -65,6 +65,7 @@
 *AI image generators turn a text prompt into original artwork, illustrations, or photorealistic images for creative use.*
 
 - **[Adobe Firefly](https://firefly.adobe.com)** — Generates images, vectors, and text effects trained on licensed content, integrated across Adobe apps. `Freemium`
+- **[AIBanner](https://www.aibanner.ai/)** — Generates banner images from text prompts and optional reference images, with tools for social banner sizing and cropping. `Paid`
 - **[Ideogram](https://ideogram.ai)** — Generates images with accurate embedded text, suited for logos, posters, and typographic designs. `Freemium`
 - **[Krea](https://www.krea.ai)** — Real-time image and video generation canvas that bundles multiple third-party AI models in one interface. `Freemium`
 - **[Leonardo.Ai](https://leonardo.ai)** — Image generation platform with fine-tuned style models and canvas editing for game and product art. `Freemium`
