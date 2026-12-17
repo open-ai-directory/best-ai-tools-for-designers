@@ -122,6 +122,7 @@
 - **[Luma Dream Machine](https://lumalabs.ai/dream-machine)** — Generates short video clips from a text prompt or image with the Ray2 model. `Freemium`
 - **[Pika](https://pika.art)** — Generates and edits short video clips from text prompts or images with effect presets. `Freemium`
 - **[Runway](https://runwayml.com)** — Generates and edits video from text or image prompts with character-consistent scenes for production pipelines. `Freemium`
+- **[SpokesX](https://www.spokesx.com)** — Generates AI spokesperson and B-roll videos with reusable brand actors, storyboard planning, and pre-publish review for design teams. `Paid`
 - **[Synthesia](https://www.synthesia.io)** — Generates AI avatar presenter videos from text scripts for marketing and training content. `Freemium`
 
 ## Sponsors
