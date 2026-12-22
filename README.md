@@ -72,6 +72,7 @@
 - **[Minglyph](https://minglyph.com/)** — Creates PNG word-art concepts from text, meaning and visual style for designers exploring poster and cover lettering. `Freemium`
 - **[NightCafe](https://nightcafe.studio)** — AI art generator combining several image models with daily free credits and a creator community. `Freemium`
 - **[Playground](https://playground.com)** — AI image editor and generator with canvas-based compositing and custom model training. `Freemium`
+- **[Seele AI Sprite Generator](https://www.seeles.ai/features/tools/sprite)** — Creates character sprites, animation frames and pixel art scenes from text prompts for 2D game artists. `Freemium`
 
 ## AI Tools for Presentation & Slide Design
 
