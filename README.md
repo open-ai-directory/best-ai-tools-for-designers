@@ -55,6 +55,7 @@
 *AI logo generators turn a business name and style preferences into a set of logo options and matching brand assets.*
 
 - **[Brandmark](https://brandmark.io)** — Generates logo concepts bundled with brand guidelines, fonts, and color palettes from a business description. `Paid`
+- **[DESIGN:OS Brand](https://github.com/jangtrinh/design-os-brand)** — Lets an AI agent help designers create logos and packaging from a brand brief and check them for print. `Free`
 - **[Designs.ai](https://designs.ai)** — Generates a logo plus matching brand assets like business cards and mockups from a text prompt. `Freemium`
 - **[Logo.com](https://logo.com)** — Generates logo concepts from a business name and style prompt, with free downloads on the entry plan. `Freemium`
 - **[Looka](https://looka.com)** — Generates logo options from a business name and style preferences, plus a matching brand kit. `Paid`
