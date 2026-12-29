@@ -91,6 +91,7 @@
 - **[Claid.ai](https://claid.ai)** — API and app for batch background removal, image upscaling, and studio-style product photo generation. `Freemium`
 - **[ClipDrop](https://clipdrop.co)** — Stability AI's toolkit for background removal, image upscaling, and AI-generated product scenes. `Freemium`
 - **[Freepik AI](https://www.freepik.com)** — Includes Magnific-powered upscaling and relighting alongside AI image generation and mockup templates. `Freemium`
+- **[ImgAI](https://imgai.ai/scenarios/product-shot)** — Lets designers upload one product photo and describe a new setting to generate a scene for a shop listing. `Freemium`
 - **[Pebblely](https://pebblely.com)** — Generates studio-style product photo backgrounds from a single uploaded product image. `Freemium`
 - **[Photoroom](https://www.photoroom.com)** — Removes backgrounds and generates product photos, mockups, and marketing images from one photo. `Freemium`
 
