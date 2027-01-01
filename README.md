@@ -112,6 +112,7 @@
 - **[Kittl](https://www.kittl.com)** — Vector design tool with a prompt-to-vector generator, AI vectorizer, and template editor for graphic design. `Freemium`
 - **[Recraft](https://www.recraft.ai/generate/icons)** — Generates vector icons and illustrations from text prompts with brand style and color controls, exportable as SVG. `Freemium`
 - **[SVGMaker](https://svgmaker.io)** — Generates and edits scalable vector graphics from a text prompt, with raster-to-SVG conversion. `Freemium`
+- **[VectorizePNG](https://vectorizepng.com)** — Traces PNG, JPG, and WebP images into editable vectors for designers, with AI enhancement for small, low-resolution images. `Freemium`
 - **[Vectorizer.AI](https://vectorizer.ai)** — Converts raster images like PNG and JPG into clean, scalable vector graphics via AI, with API access. `Freemium`
 
 ## AI Tools for Video & Motion Design
