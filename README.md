@@ -117,6 +117,7 @@
 ## AI Tools for Video & Motion Design
 
 *AI video tools generate motion graphics, talking-head avatars, or clips from a text prompt, image, or script.*
+- **[GenPlenty](https://genplenty.com)** — Lets motion designers animate an existing illustration or generate the first frame from a text prompt. `Paid`
 
 - **[HeyGen](https://www.heygen.com)** — Generates AI avatar videos with voice translation and lip-sync for marketing, training, and social content. `Freemium`
 - **[Luma Dream Machine](https://lumalabs.ai/dream-machine)** — Generates short video clips from a text prompt or image with the Ray2 model. `Freemium`
